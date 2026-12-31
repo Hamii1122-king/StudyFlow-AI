@@ -1,0 +1,135 @@
+{
+  "initialized": true,
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Review database normalization",
+      "subject": "Database Systems",
+      "due": "Today · 4:00 PM",
+      "priority": "High",
+      "done": false
+    },
+    {
+      "id": 2,
+      "title": "Complete ML lab exercise",
+      "subject": "Machine Learning",
+      "due": "Today · 6:30 PM",
+      "priority": "Medium",
+      "done": false
+    },
+    {
+      "id": 3,
+      "title": "Read chapter 4 notes",
+      "subject": "Data Structures",
+      "due": "Tomorrow · 10:00 AM",
+      "priority": "Low",
+      "done": true
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "title": "Database normalization",
+      "body": "1NF: remove repeating groups.\n2NF: remove partial dependency.\n3NF: remove transitive dependency.",
+      "tag": "Database Systems"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "09:00",
+      "day": "Mon",
+      "title": "Database Systems",
+      "detail": "Normalization · Chapter 4",
+      "color": "purple",
+      "length": "60 min",
+      "id": "seed-0"
+    },
+    {
+      "time": "11:30",
+      "day": "Mon",
+      "title": "Machine Learning",
+      "detail": "Supervised learning practice",
+      "color": "cyan",
+      "length": "45 min",
+      "id": "seed-1"
+    },
+    {
+      "time": "14:00",
+      "day": "Mon",
+      "title": "Data Structures",
+      "detail": "Binary trees revision",
+      "color": "orange",
+      "length": "50 min",
+      "id": "seed-2"
+    },
+    {
+      "time": "16:30",
+      "day": "Mon",
+      "title": "Break & recap",
+      "detail": "Review today’s progress",
+      "color": "green",
+      "length": "20 min",
+      "id": "seed-3"
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "subject": "Database Systems",
+      "date": "2026-12-19",
+      "color": "purple"
+    },
+    {
+      "id": 2,
+      "subject": "Machine Learning",
+      "date": "2026-12-23",
+      "color": "cyan"
+    },
+    {
+      "id": 3,
+      "subject": "Data Structures",
+      "date": "2027-01-04",
+      "color": "amber"
+    }
+  ],
+  "chat": [
+    {
+      "role": "ai",
+      "text": "Hi! I’m your StudyFlow coach. Ask me to explain a topic, make a revision plan, or quiz you."
+    },
+    {
+      "role": "user",
+      "text": "hi"
+    },
+    {
+      "role": "user",
+      "text": "hi"
+    },
+    {
+      "role": "user",
+      "text": "hi"
+    },
+    {
+      "role": "user",
+      "text": "hi"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subject-databases",
+      "name": "Database Systems",
+      "color": "purple"
+    },
+    {
+      "id": "subject-ml",
+      "name": "Machine Learning",
+      "color": "cyan"
+    },
+    {
+      "id": "subject-ds",
+      "name": "Data Structures",
+      "color": "orange"
+    }
+  ],
+  "updatedAt": "2026-12-03T20:01:10.996Z"
+}

@@ -1,0 +1,139 @@
+:root {
+  --bg: #f7f5fb;
+  --line: #e9e5f0;
+  --muted: #716d7d;
+  --purple: #7152d9;
+  --cyan: #568b91;
+  --green: #19805a;
+  --orange: #d97858;
+  --brand: #6948cf;
+  --brand-strong: #5637bb;
+  --brand-soft: #f0edfb;
+  --coral: #d97858;
+  --coral-soft: #fff0e9;
+}
+
+body { background: #f7f5fb; }
+body::before {
+  background:
+    radial-gradient(ellipse 58rem 40rem at 94% 4%, rgba(201, 187, 255, .43), transparent 72%),
+    radial-gradient(ellipse 54rem 42rem at 4% 48%, rgba(188, 224, 222, .3), transparent 72%),
+    radial-gradient(ellipse 50rem 34rem at 77% 100%, rgba(255, 205, 180, .31), transparent 74%),
+    radial-gradient(rgba(100, 73, 160, .075) .7px, transparent .8px);
+  background-size: auto, auto, auto, 22px 22px;
+}
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline-color: #7658d8; }
+
+/* Orchid is the signature color; persimmon is reserved for small highlights. */
+.brand-mark { background: linear-gradient(145deg, #795cde, #5638b8); box-shadow: 0 5px 14px rgba(96, 69, 194, .2); }
+.brand-mark img { display: block; width: 38px; height: 38px; }
+.brand-spark { color: #ffd0b8; }
+.brand b span { color: var(--brand); }
+.nav-link.active { color: #583bb7; background: #f0edfb; box-shadow: inset 3px 0 #7658d8; }
+.nav-link.active svg { color: #6948cf; }
+.new-dot { background: var(--coral); }
+.streak-icon { color: var(--coral); }
+.streak-live { color: #6246bd; }
+.streak-days span.lit { color: #583bb7; background: #e9e3fb; }
+.avatar, .top-avatar { color: #5b40ba; border-color: #ddd4f7; background: #eee9fb; }
+.searchbox:focus-within { border-color: #a18be8; box-shadow: 0 0 0 3px rgba(105, 72, 207, .1); }
+.icon-btn:hover { color: #5b3dba; background: #f0edfb; }
+.notification i { background: var(--coral); }
+
+.hero { border-color: #e2d9f5; background: linear-gradient(112deg, #f1edfb 0%, #f8f5fc 54%, #fff0e9 100%); box-shadow: 0 12px 30px rgba(73, 48, 132, .055); }
+.hero:after { background-image: linear-gradient(rgba(105, 72, 207, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(105, 72, 207, .045) 1px, transparent 1px); }
+.hero-pill, .hero h1 em, .hero-index span { color: #6546c9; }
+.hero h1 { color: #302744; }
+.hero-copy p { color: #716b7f; }
+.hero-glow { background: #886de0; opacity: .18; }
+.orbit { border-color: rgba(109, 79, 205, .2); }
+.book-stack { color: #6847c7; }
+.book-a { background: linear-gradient(90deg, #8b70e0, #553bad); }
+.book-b { background: linear-gradient(90deg, #b28de2, #7755b9); }
+.book-c { background: linear-gradient(90deg, #ffc5a8, #d97858); }
+.float-chip svg { color: #6948cf; }
+.float-chip b { color: #c66547; }
+.float-chip { border-color: #e7def3; box-shadow: 0 8px 20px rgba(68, 47, 120, .1); }
+.hero-index { color: #827b91; }
+
+.btn-primary, .send-btn { background: #6948cf; border-color: #6948cf; box-shadow: 0 4px 12px rgba(105, 72, 207, .16); }
+.btn-primary:hover, .send-btn:hover { background: #5637bb; border-color: #5637bb; }
+.btn-ghost { color: #584a78; border-color: #dfd7ee; }
+.btn-ghost:hover { color: #5a3dbb; }
+.stat-icon.violet { color: #6746c7; background: #f0edfb; }
+.stat-icon.blue { color: #477b84; background: #eaf3f4; }
+.text-btn, .bottom-link, .task-progress b { color: #6546c5; }
+.date-dot { background: #795bd8; }
+.schedule-add { color: #6042c1; border-color: #d9d0f1; background: #faf9fe; }
+.schedule-add:hover { background: #f0edfb; }
+.coach-panel { background: linear-gradient(145deg, #f5f2fd, #fff 70%); border-color: #e5dff2; }
+.sparkle-text { color: #7659d2; }
+.bot-avatar { color: #6948cf; border-color: #e2daf4; background: #f0edfb; }
+.suggestions button:hover, .prompt-chips button:hover { color: #583bb7; border-color: #c9bbed; background: #f2effc; }
+.coach-cta { color: #6042c1; }
+.progress-track i { background: linear-gradient(90deg, #8065de, #6948cf); }
+.task-check:hover { border-color: #6948cf; }
+.select-small { color: #5f5478; }
+.bar { background: linear-gradient(180deg, #a08be8, #6948cf); }
+.chart-foot span i { background: #795bd8; }
+.task-filters button:hover { color: #583bb7; background: #f2effc; }
+.task-filters button.selected { color: #583bb7; }
+.task-filters button.selected span { color: #583bb7; background: #e9e3fb; }
+.week-day.today { border-color: #b2a2e8; background: #f3f0fc; }
+.week-day.today b { color: #5b3dbd; }
+.week-day i { background: linear-gradient(#a08ae8, #6948cf); }
+.chat-top small { color: #5e48a0; }
+.powered { color: #6248b5; border-color: #e2daf4; background: #f8f6fd; }
+.bubble { color: #3d354d; background: #f0edf7; }
+.user .bubble { background: #6948cf; }
+.mini-bot { color: #6948cf; background: #eee9fb; }
+.typing-indicator i { background: #7658d8; }
+.chat-input:focus-within { border-color: #a18be8; box-shadow: 0 0 0 3px rgba(105, 72, 207, .1); }
+.note-icon { color: #6948cf; background: #f0edfb; }
+.note-tag { color: #6349b0; background: #f1eef9; }
+.focus-label, .focus-tip svg { color: #6b4bc9; }
+.focus-tabs button.selected { color: #5b3dbd; background: #f0edfb; }
+.timer-ring { background: conic-gradient(#7658d8 0 74%, #e9e5f0 74% 100%); box-shadow: 0 8px 28px rgba(105, 72, 207, .12); }
+.timer-ring span { color: #312944; }
+.exam-icon { color: #6948cf; background: #f0edfb; }
+.countdown b { color: #6546c5; }
+.exam-days { color: #6546c5; background: #f0edfb; }
+.modal-backdrop { background: rgba(40, 31, 57, .38); }
+.ai-setup { border-color: #ded6f2; background: linear-gradient(110deg, #f2effb, #fff); }
+.ai-setup-icon { color: #6948cf; background: #e9e3fb; }
+.ai-setup code { color: #5237ab; }
+::-webkit-scrollbar-thumb { background: #cfc5e7; border-color: #f7f5fb; }
+
+/* Keep the interface visibly colored instead of sitting on a white canvas. */
+body { background: #e9e3f1; }
+body::before {
+  background:
+    url('./studyflow-pattern.svg') center / cover no-repeat,
+    radial-gradient(ellipse 58rem 40rem at 94% 4%, rgba(175, 151, 239, .46), transparent 72%),
+    radial-gradient(ellipse 54rem 42rem at 4% 48%, rgba(132, 200, 193, .35), transparent 72%),
+    radial-gradient(ellipse 50rem 34rem at 77% 100%, rgba(240, 160, 127, .32), transparent 74%),
+    radial-gradient(rgba(88, 59, 145, .095) .7px, transparent .8px);
+  background-size: cover, auto, auto, auto, 22px 22px;
+}
+.sidebar { background: #eee9f6; border-right-color: #ddd5e9; }
+.topbar { background: rgba(239, 233, 247, .94); border-bottom-color: #ded6e9; }
+.main { background: transparent; }
+.searchbox { background: #f5f0fa; border-color: #ded6e9; }
+.searchbox kbd { background: #eee8f5; border-color: #dcd3e8; }
+.stat-card, .panel, .full-panel, .note-editor, .exam-side, .settings-panel { background: #faf7fe; border-color: #e2d9ed; }
+.coach-panel { background: linear-gradient(145deg, #f0eafb, #fbf7fd 72%); }
+.chat-body { background: #f5f0fa; }
+.chat-input { background: #fdfaff; border-color: #ddd3eb; }
+.week-day { background: #f6f1fa; border-color: #e2d9ed; }
+.week-day.today { background: #eee7fa; }
+.focus-panel { background: radial-gradient(ellipse at 50% 40%, #eee6fa, transparent 64%), #faf7fe; }
+.exam-feature { background: linear-gradient(145deg, #eee6fa, #faf5fc 70%); }
+.modal { background: #f9f5fc; border-color: #ded5e9; }
+.note-editor input, .note-editor textarea, .modal input, .modal select { background: #f5f0fa; border-color: #e0d7eb; }
+.float-chip { background: rgba(247, 242, 251, .96); }
+.btn-ghost { background: rgba(240, 234, 248, .75); }
+.btn-ghost:hover { background: #f6f1fa; }
+.task-filters { background: #f4eff8; border-color: #e2d9ed; }
+.task-filters button.selected { background: #fbf8fd; }
+.progress-track { background: #e8e1f0; }
+.chat-error { background: #f9eae7; }

@@ -1,0 +1,10 @@
+{
+  "name": "studyflow-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix StudyFlow-Ready run dev -- --open",
+    "start": "npm run dev",
+    "build": "npm --prefix StudyFlow-Ready run build",
+    "desktop": "npm --prefix StudyFlow-Ready run desktop"
+  }
+}

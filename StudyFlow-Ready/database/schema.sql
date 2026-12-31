@@ -1,0 +1,13 @@
+-- StudyFlow SQLite database schema
+PRAGMA foreign_keys = ON;
+CREATE TABLE IF NOT EXISTS app_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS subjects (id TEXT PRIMARY KEY,name TEXT NOT NULL,color TEXT,data_json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS tasks (id TEXT PRIMARY KEY,title TEXT NOT NULL,subject TEXT,due TEXT,priority TEXT,done INTEGER NOT NULL DEFAULT 0,data_json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS notes (id TEXT PRIMARY KEY,title TEXT NOT NULL,body TEXT,tag TEXT,data_json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS schedule (id TEXT PRIMARY KEY,day TEXT,time TEXT,title TEXT NOT NULL,detail TEXT,color TEXT,length TEXT,data_json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS exams (id TEXT PRIMARY KEY,subject TEXT NOT NULL,date TEXT NOT NULL,color TEXT,data_json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS chat (id INTEGER PRIMARY KEY AUTOINCREMENT,role TEXT NOT NULL,text TEXT NOT NULL,data_json TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_tasks_subject ON tasks(subject);
+CREATE INDEX IF NOT EXISTS idx_tasks_due ON tasks(due);
+CREATE INDEX IF NOT EXISTS idx_exams_date ON exams(date);
+CREATE INDEX IF NOT EXISTS idx_schedule_day_time ON schedule(day,time);

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+.env.local
+!.env.example
+data/*.db-wal
+data/*.db-shm
+data/gemini-interaction.json
+
+.vercel
+/release/
